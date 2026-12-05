@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playwm"
+version = "0.1.0"
+description = "A JEPA world model that learns from play and its own practice, and plans with a learned critic"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Haddy Alchaer"}]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "numpy",
+    "jepa-dojo @ git+https://github.com/halcdev/jepa-dojo@24f06e93ef572a6c72ff5e7ee66b9609aec57e1b",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["playwm*"]
+
+[tool.setuptools.package-data]
+"playwm" = ["weights/*.pt", "weights/SHA256SUMS", "tests/data/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["playwm"]
