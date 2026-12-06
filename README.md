@@ -2,9 +2,9 @@
 
 # PlayWM
 
-PlayWM is a JEPA world model that learns Push-T Pro with no expert demonstrations and no task reward, trained on goal-free play and then on 9 rounds of its own practice attempts. It plans the way other JEPA world models do, by imagining candidate action sequences in latent space and executing the best one, except that it scores each imagined future with a learned critic that estimates the number of steps left to the goal, instead of the distance between two embeddings. From camera images and one goal image, with the T, the pusher and the goal placed at random anywhere on the table, it solves 485 of the 500 Push-T Pro test tasks I kept sealed (97%), and 478 of the 500 tasks in the public test set that anyone can rerun with the [JEPA Dojo](https://github.com/halcdev/jepa-dojo) grader.
+PlayWM is a JEPA world model that learns [Push-T Pro](https://haddyalchaer.com/pusht-pro) with no expert demonstrations and no task reward, trained on goal-free play and then on 9 rounds of its own practice attempts. It plans the way other JEPA world models do, by imagining candidate action sequences in latent space and executing the best one, except that it scores each imagined future with a learned critic that estimates the number of steps left to the goal, instead of the distance between two embeddings. From camera images and one goal image, with the T, the pusher and the goal placed at random anywhere on the table, it solves 485 of the 500 Push-T Pro test tasks I kept sealed (97%), and 478 of the 500 tasks in the public test set that anyone can rerun with the [JEPA Dojo](https://github.com/halcdev/jepa-dojo) grader.
 
-[The write-up](PLACEHOLDER-article-url) shows how it all came together. This repo has the model code, the trained weights (36 MB) and the code that trains every stage from scratch.
+[The PlayWM writeup](https://haddyalchaer.com/playwm) shows how it all came together. This repo has the model code, the trained weights (36 MB) and the code that trains every stage from scratch.
 
 ## Results
 
